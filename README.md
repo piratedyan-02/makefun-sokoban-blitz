@@ -34,7 +34,7 @@ Verified locally against an independent brute-force 0-1 BFS solver on
 single box, box in a corner, box against a goalless wall) — 0 mismatches.
 Deterministic: two runs on the same input write identical bytes.
 Benchmark: 9 of 10 random 12x12 boards with 3–5 boxes solve in ≤1.4 s;
-one wide-open 5-box random board did not finish in 60 s (random open
+one wide-open 5-box random board did not finish in 240 s (random open
 scatter is far harder than a designed classic level; exactness is kept,
 a timeout would lose only that case).
 
